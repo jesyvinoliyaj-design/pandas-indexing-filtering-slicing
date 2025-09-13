@@ -1,0 +1,8 @@
+Patient_ID,Name,Age,Blood_Pressure,Cholesterol,Disease,Family_History,City
+201,John,65,130,220,Diabetes,Heart Disease,Los Angeles
+202,Alice,45,118,180,Hypertension,None,New York
+203,Bob,72,140,250,Diabetes,Heart Disease,Houston
+204,Charlie,55,125,200,Heart Disease,Heart Disease,Chicago
+205,Eva,60,135,230,Heart Disease,Heart Disease,Houston
+206,Frank,50,145,190,Diabetes,Diabetes,Los Angeles
+207,Grace,68,128,210,Hypertension,Heart Disease,San Francisco

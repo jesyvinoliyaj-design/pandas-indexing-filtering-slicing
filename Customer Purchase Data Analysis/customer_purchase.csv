@@ -1,0 +1,8 @@
+Customer_ID,Customer_Name,Product_Category,Purchase_Amount,Items_Purchased,Purchase_Date,City,Region
+101,Alice,Electronics,1200,2,2025-01-15,New York,East
+102,Bob,Furniture,800,3,2025-02-10,San Francisco,West
+103,Charlie,Electronics,450,1,2025-03-05,Chicago,Midwest
+104,David,Clothing,300,4,2025-01-20,New York,East
+105,Eva,Furniture,1500,5,2025-02-25,San Francisco,West
+106,Frank,Electronics,600,2,2025-03-15,Los Angeles,West
+107,Grace,Furniture,950,6,2025-01-30,Chicago,Midwest
